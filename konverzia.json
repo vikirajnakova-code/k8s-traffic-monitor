@@ -1,0 +1,16 @@
+{
+	"apeVersion": "v1",
+	"kind": "Pod",
+	"metadata": {
+		"name": "web-server"
+	},
+	"spec": {
+		"containers": [
+		{
+			"name": "ngnix",
+			"image": "nginx:1.25"
+		}
+		]
+	}
+}
+

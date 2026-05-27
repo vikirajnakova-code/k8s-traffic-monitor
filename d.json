@@ -1,0 +1,10 @@
+{
+	"name": "Viki",
+	"age": 18,
+	"is_learning_devops": true,
+	"favourite_tools": ["Docker", "Kubernetes", "Linux", "Git", "Terraform", "JSON"],
+	"address": {
+		"city": "Bratislava",
+		"country": "Slovakia"
+	}
+}

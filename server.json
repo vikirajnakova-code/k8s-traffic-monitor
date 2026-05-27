@@ -1,0 +1,7 @@
+{
+	"nazov": "web-server-01", 
+	"ip": "192.168.1.50", 
+	"status": "running", 
+	"cpu_cores": 4, 
+	"tagy": ["vystavba", "frontend"]
+}

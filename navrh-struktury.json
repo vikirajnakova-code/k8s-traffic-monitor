@@ -1,0 +1,9 @@
+{
+	"nazov": "Bitcoin Suisse",
+	"aktivna": true,
+	"pobocky": ["Bratislava", "Kosice", "Trnava"],
+	"riaditel": {
+		"meno": "Jan",
+		"vek": 46
+	}
+}
